@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Title of the document</title>
+</head>
+
+<body>
+Content of the document......
+
+<script>
+
+console.log("Math:")
+// var x
+var x = 5;
+console.log(x);
+
+// var y
+var y = 3;
+console.log(y);
+
+// var number values
+
+var z = x * y;
+console.log(z);
+
+var zplus = x + y;
+console.log(zplus);
+
+var zminus = x - y;
+console.log(zminus);
+
+var zdivide = x / y;
+console.log(zdivide);
+
+// var string manipulation
+console.log("Strings:");
+
+var first = 'Christian';
+var middle = 'Clay';
+var last = 'McDonald';
+var name = "My name is " + first + " " + middle + " " + last;
+console.log(name)
+
+// function to square numbers
+console.log("Squares:");
+
+function squareNum(theNumb) {
+  // squared = theNumb * theNumb;
+  squared = Math.pow(theNumb, 2);
+  return squared;
+}
+
+console.log(squareNum(5));
+console.log(squareNum(2));
+console.log(squareNum(100));
+
+// function to make name
+function makeName(firstName, middleName, lastName) {
+  fullName = firstName + " " + middleName + " " + lastName;
+  return fullName;
+}
+
+console.log("Names:");
+console.log(makeName("Christian", "Clay", "McDonald"));
+
+// Better fuction to make name
+console.log("Better names:");
+
+function betterName(firstName, middleName, lastName) {
+  if (middleName === "" || middleName === undefined) {
+    fullName = firstName + " " + lastName;
+    return fullName;
+  } else {
+    fullName = firstName + " " + middleName + " " + lastName;
+    return fullName;
+  }
+}
+
+console.log(betterName("Christian", "", "McDonald"));
+console.log(betterName("Christian", "Clay", "McDonald"));
+
+// Scores
+console.log("Scores:");
+
+function whoWon(home, away) {
+  if (home > away) {
+    return "The home team wins!";
+  } else if (away > home) {
+    return "The away time wins!";
+  } else {
+    return "Tie";
+  }
+}
+
+console.log(whoWon(2,5));
+console.log(whoWon(5,2));
+console.log(whoWon(5,5));
+
+
+</script>
+
+</body>
+
+</html>
