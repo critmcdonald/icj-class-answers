@@ -55,3 +55,8 @@ ol {
 li {
   margin-left: -40px;
 }
+
+blockquote {
+  border-left: 4px grey solid;
+  padding-left: 20px;
+}
