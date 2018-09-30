@@ -10,7 +10,7 @@ Content of the document......
 
 <script>
 
-console.log("Math:")
+console.log("Let's do some math:")
 // var x
 var x = 5;
 console.log(x);
@@ -34,23 +34,30 @@ var zdivide = x / y;
 console.log(zdivide);
 
 // var string manipulation
-console.log("Strings:");
+console.log("Working with strings:");
 
 var first = 'Christian';
 var middle = 'Clay';
 var last = 'McDonald';
-var name = "My name is " + first + " " + middle + " " + last;
-console.log(name)
+var name =  first + " " + middle + " " + last;
+console.log(name);
+
+var statement = "My name is " + name;
+
+var greeting = statement;
+console.log(greeting);
 
 // function to square numbers
-console.log("Squares:");
+console.log("Using functions:");
 
-function squareNum(theNumb) {
+function makeSquare(theNumb) {
   // squared = theNumb * theNumb;
   squared = Math.pow(theNumb, 2);
   return squared;
 }
 
+try01 = makeSquare(3);
+console.log(try01);
 console.log(squareNum(5));
 console.log(squareNum(2));
 console.log(squareNum(100));
@@ -63,6 +70,7 @@ function makeName(firstName, middleName, lastName) {
 
 console.log("Names:");
 console.log(makeName("Christian", "Clay", "McDonald"));
+console.log(makeName("Robert", "\"Beto\"", "O'Rourke"));
 
 // Better fuction to make name
 console.log("Better names:");
