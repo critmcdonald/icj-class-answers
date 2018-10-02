@@ -36,15 +36,13 @@ console.log(zdivide);
 // var string manipulation
 console.log("Working with strings:");
 
-var first = 'Christian';
-var middle = 'Clay';
-var last = 'McDonald';
-var name =  first + " " + middle + " " + last;
+var firstName = 'Christian';
+var middleName = 'Clay';
+var lastName = 'McDonald';
+var name =  firstName + " " + middleName + " " + lastName;
 console.log(name);
 
-var statement = "My name is " + name;
-
-var greeting = statement;
+var greeting = "My name is " + name;
 console.log(greeting);
 
 // function to square numbers
@@ -56,6 +54,9 @@ function makeSquare(theNumb) {
   return squared;
 }
 
+// console.log(squared);
+
+
 try01 = makeSquare(3);
 console.log(try01);
 console.log(squareNum(5));
@@ -64,7 +65,7 @@ console.log(squareNum(100));
 
 // function to make name
 function makeName(firstName, middleName, lastName) {
-  fullName = firstName + " " + middleName + " " + lastName;
+  var fullName = firstName + " " + middleName + " " + lastName;
   return fullName;
 }
 
@@ -72,10 +73,40 @@ console.log("Names:");
 console.log(makeName("Christian", "Clay", "McDonald"));
 console.log(makeName("Robert", "\"Beto\"", "O'Rourke"));
 
-// Better fuction to make name
+
+// function to make name
+function makeBetterName(firstName, middleName, lastName) {
+  var fullName = firstName + " " + middleName + " " + lastName;
+  return fullName;
+}
+
+console.log(makeBetterName("Joan", "Marie", "Larkin"));
+
+
+// function to test if middle name is single letter
+// function makeBetterName(firstName, middleName, lastName) {
+//   if (middleName.length === 1) {
+//     var middleName = middleName + ".";
+//     var fullName = firstName + " " + middleName + " " + lastName;
+//     return fullName;
+//   } else {
+//     fullName = firstName + " " + middleName + " " + lastName;
+//     return fullName;
+//   }
+// }
+
+// console.log(makeBetterName("Christian", "Clay", "McDonald"))
+// console.log(makeBetterName("Donald", "J", "Trump"))
+
+
+/* 
+THIS NEEDS TO BE UPDATED
+*/
+
 console.log("Better names:");
 
-function betterName(firstName, middleName, lastName) {
+// Makes names with middle name blank
+function makeBestName(firstName, middleName, lastName) {
   if (middleName === "" || middleName === undefined) {
     fullName = firstName + " " + lastName;
     return fullName;
@@ -85,8 +116,8 @@ function betterName(firstName, middleName, lastName) {
   }
 }
 
-console.log(betterName("Christian", "", "McDonald"));
-console.log(betterName("Christian", "Clay", "McDonald"));
+console.log(makeBestName("Christian", "", "McDonald"));
+console.log(makeBestName("Christian", "Clay", "McDonald"));
 
 // Scores
 console.log("Scores:");
