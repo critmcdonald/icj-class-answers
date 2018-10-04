@@ -11,38 +11,35 @@ Content of the document......
 <script>
 
 console.log("Let's do some math:")
-// var x
-var x = 5;
+
+// let x
+let x = 5;
 console.log(x);
 
-// var y
-var y = 3;
+// let y
+let y = 3;
 console.log(y);
 
-// var number values
-
-var z = x * y;
+// let number values
+let z = x * y;
 console.log(z);
 
-var zplus = x + y;
+let zplus = x + y;
 console.log(zplus);
 
-var zminus = x - y;
+let zminus = x - y;
 console.log(zminus);
 
-var zdivide = x / y;
+let zdivide = x / y;
 console.log(zdivide);
 
-// var string manipulation
+// let string manipulation
 console.log("Working with strings:");
 
-var firstName = 'Christian';
-var middleName = 'Clay';
-var lastName = 'McDonald';
-var name =  firstName + " " + middleName + " " + lastName;
-console.log(name);
-
-var greeting = "My name is " + name;
+let firstName = 'Christian';
+let middleName = 'Clay';
+let lastName = 'McDonald';
+let greeting =  firstName + " " + middleName + " " + lastName;
 console.log(greeting);
 
 console.log("Using functions:");
@@ -64,7 +61,7 @@ console.log(squareNum(100));
 
 // function to make name
 function makeName(firstName, middleName, lastName) {
-  var fullName = firstName + " " + middleName + " " + lastName;
+  let fullName = firstName + " " + middleName + " " + lastName;
   return fullName;
 }
 
@@ -106,15 +103,25 @@ function makeBlankName(firstName, middleName, lastName) {
 console.log(makeBlankName("Christian", "", "McDonald"));
 console.log(makeBlankName("Christian", "Clay", "McDonald"));
 
-
-
-
-// NEED CODE HERE THAT COMBINES NO MIDDLE WITH MIDDLE INITIAL.
-
+// Makes name with blank middle or first letter or name
+function makeBestName(firstName, middleName, lastName) {
+  if (middleName === "" || middleName === undefined) {
+    fullName = firstName + " " + lastName;
+    return fullName;
+  } else if (middleName.length === 1) {
+      middleName = middleName + ".";
+      let fullName = firstName + " " + middleName + " " + lastName;
+      return fullName;
+  } else {
+    fullName = firstName + " " + middleName + " " + lastName;
+    return fullName;
+  }
+}
 
 // Scores
 console.log("Scores:");
 
+// says who won game
 function whoWon(home, away) {
   if (home > away) {
     return "The home team wins!";
