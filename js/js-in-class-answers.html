@@ -86,38 +86,6 @@ function makeBetterName(firstName, middleName, lastName) {
 console.log(makeBetterName("Donald", "F", "Trump"));
 console.log(makeBetterName("Joan", "Marie", "Larkin"));
 
-
-console.log("Blank middle names names:");
-
-// Makes names with middle name blank
-function makeBlankName(firstName, middleName, lastName) {
-  if (middleName === "" || middleName === undefined) {
-    fullName = firstName + " " + lastName;
-    return fullName;
-  } else {
-    fullName = firstName + " " + middleName + " " + lastName;
-    return fullName;
-  }
-}
-
-console.log(makeBlankName("Christian", "", "McDonald"));
-console.log(makeBlankName("Christian", "Clay", "McDonald"));
-
-// Makes name with blank middle or first letter or name
-function makeBestName(firstName, middleName, lastName) {
-  if (middleName === "" || middleName === undefined) {
-    fullName = firstName + " " + lastName;
-    return fullName;
-  } else if (middleName.length === 1) {
-      middleName = middleName + ".";
-      let fullName = firstName + " " + middleName + " " + lastName;
-      return fullName;
-  } else {
-    fullName = firstName + " " + middleName + " " + lastName;
-    return fullName;
-  }
-}
-
 // Scores
 console.log("Scores:");
 
