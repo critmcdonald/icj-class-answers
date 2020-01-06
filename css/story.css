@@ -44,6 +44,10 @@ h4 {
   font-size: 0.9rem;
 }
 
+.byline span {
+  font-style: italic;
+}
+
 .credit {
   margin-top: 2px;
   text-align: right;
@@ -53,11 +57,13 @@ ol {
   list-style-position: inside;
 }
 
-li {
-  margin-left: -40px;
-}
-
 blockquote {
   border-left: 4px grey solid;
   padding-left: 20px;
+  margin-left: 30px;
+}
+
+#comment-notes {
+  background-color: #CCC;
+  padding: 12px;
 }
