@@ -1,112 +1,91 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Title of the document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Practice</title>
 </head>
-
 <body>
-Content of the document......
+  <script>
+    // This is a comment
+    console.log("Let's do math");
 
-<script>
+    let x = 5;
+    console.log(x);
+    let y = 3;
+    console.log(y);
 
-console.log("Let's do some math:")
+    let z = x * y;
+    console.log(z)
+    
+    console.log("Math on my own");
+    let zPlus = x + y;
+    console.log(zPlus);
 
-// let x
-let x = 5;
-console.log(x);
+    console.log("Working with strings");
 
-// let y
-let y = 3;
-console.log(y);
+    let firstName = 'Christian';
+    let middleName = 'Clay';
+    let lastName = 'McDonald';
+    let name = firstName + " " + middleName + " " + lastName;
+    console.log(name);
+    
 
-// let number values
-let z = x * y;
-console.log(z);
-
-let zplus = x + y;
-console.log(zplus);
-
-let zminus = x - y;
-console.log(zminus);
-
-let zdivide = x / y;
-console.log(zdivide);
-
-// let string manipulation
-console.log("Working with strings:");
-
-let firstName = 'Christian';
-let middleName = 'Clay';
-let lastName = 'McDonald';
-let greeting =  firstName + " " + middleName + " " + lastName;
-console.log(greeting);
-
-console.log("Using functions:");
-
-// makes squred numbers
-function makeSquare(theNumb) {
-  // squared = theNumb * theNumb;
-  squared = Math.pow(theNumb, 2);
-  return squared;
-}
-
-// console.log(squared);
-
-try01 = makeSquare(3);
-console.log(try01);
-console.log(makeSquare(5));
-console.log(makeSquare(2));
-console.log(makeSquare(100));
-
-// function to make name
-function makeName(firstName, middleName, lastName) {
-  let fullName = firstName + " " + middleName + " " + lastName;
-  return fullName;
-}
-
-console.log("Names:");
-console.log(makeName("Christian", "Clay", "McDonald"));
-console.log(makeName("Robert", "\"Beto\"", "O'Rourke"));
-
-
-console.log("A better name generator:");
-// makes a middle name with middle initial
-function makeBetterName(firstName, middleName, lastName) {
-  if (middleName.length === 1) {
-    middleName = middleName + ".";
-    let fullName = firstName + " " + middleName + " " + lastName;
-    return fullName;
-  } else {
+  // Make a name with middle initial
+  console.log("Better name function");
+  function makeBetterName(firstName, middleName, lastName) {
+    if (middleName.length === 1) {
+      return true;
+    }
     let fullName = firstName + " " + middleName + " " + lastName;
     return fullName;
   }
-}
 
-console.log(makeBetterName("Donald", "F", "Trump"));
-console.log(makeBetterName("Joan", "Marie", "Larkin"));
+  console.log(makeBetterName("Joan", "Marie", "Larkin"));
+  console.log(makeBetterName("John", "F", "Kennedy"));
 
-// Scores
-console.log("Scores:");
-
-// says who won game
-function whoWon(home, away) {
-  if (home > away) {
-    return "The home team wins!";
-  } else if (away > home) {
-    return "The away time wins!";
-  } else {
-    return "Tie";
+  // home vs away
+  console.log("scoreCompare function");
+  function scoreCompare(home, away) {
+    if (home > away) {
+      return "Home team wins!";
+    } else {
+      return "Away team wins :("
+    }
   }
-}
+  console.log(scoreCompare(5,3));
+  console.log(scoreCompare(3,5));
 
-console.log(whoWon(2,5));
-console.log(whoWon(5,2));
-console.log(whoWon(5,5));
+  // Consider a tie
+  function newScoreCompare(home, away) {
+    if (home === away) {
+      return "It's a tie"
+    } else if (home > away) {
+      return "Home team wins!"
+    } else {
+      return "Away team wins."
+    }
+  }
 
+  console.log(newScoreCompare(5,3));
+  console.log(newScoreCompare(3,5));
+  console.log(newScoreCompare(3,3));
 
-</script>
+  // Tie in else if
+  function tieElseIf(home, away) {
+    if (home > away) {
+      return "Home team wins"
+    } else if (home === away) {
+      return "It's a tie"
+    } else {
+      return "Away team wins"
+    }
+  }
+  console.log(tieElseIf(5,3));
+  console.log(tieElseIf(3,5));
+  console.log(tieElseIf(3,3));
 
+  </script>
 </body>
 
 </html>
