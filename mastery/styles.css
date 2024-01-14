@@ -1,27 +1,32 @@
-@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@700&display=swap');
-
+/* Resets fonts */
 body {
   font-family: 'Times New Roman', Times, serif;
   font-size: 62.5%;
 }
 
+/* Sets article width */
 article {
   max-width: 620px;
+  margin: 20px auto;
+  /* margin-top: 20px;
   margin-right: auto;
-  margin-bottom: 30px;
-  margin-left: auto;
+  margin-bottom: 20px;
+  margin-left: auto; */
 }
 
+/* Sets base fonts */
 p, ul, ol, dl {
   font-size: 1.2rem;
   line-height: 1.7rem;
   margin-bottom: 12px;
 }
 
+/* Headline font */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Ubuntu', sans-serif;
 }
 
+/* Headline sizes */
 h1 {
   font-size: 2.75rem;
   margin: 20px 0;
@@ -41,31 +46,44 @@ h4 {
   font-size: 1rem;
 }
 
-.credit, .byline {
+/* display type */
+figcaption, .byline {
   font-family: Arial, sans-serif;
   font-size: 0.9rem;
 }
 
+/* styles the date */
 .byline span {
   font-style: italic;
 }
 
-.credit {
+/* image and caption styles */
+figure img {
+  width: 100%;
+}
+
+figcaption {
   margin-top: 2px;
+  margin-bottom: 10px;
   text-align: right;
 }
 
+/* Lines up list */
 ol {
   list-style-position: inside;
 }
 
+/* Sets blockquote styles */
 blockquote {
   border-left: 4px grey solid;
   padding-left: 20px;
   margin-left: 30px;
+  margin: 30px 40px 30px;
 }
 
 #comment-notes {
+  max-width: 620px;
+  margin: 20px auto;
   background-color: #CCC;
   padding: 12px;
 }
