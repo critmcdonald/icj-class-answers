@@ -47,7 +47,7 @@ dl {
   font-family: Tahoma, Arial, sans-serif;
   font-size: 1.4rem;
   padding: 12px 0px;
-  margin-top: 15px;
+  margin-top: 16px;
 }
 
 dt {
@@ -93,23 +93,18 @@ ol {
 }
 
 ol li {
-  margin-bottom: 8px;
-}
-
-#nutrition ul {
-  clear: both;
+  margin-top: 8px;
 }
 
 #nutrition li {
   list-style-type: none;
   border-bottom: grey dotted 1px;
   float: left;
-  width: 48%
+  width: 48%;
 }
 
 #nutrition li:nth-child(odd) {
-  /* background-color: red; */
-  margin-right: 10px;
+  margin-right: 20px;
 }
 
 footer {
